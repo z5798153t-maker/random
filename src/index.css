@@ -1,0 +1,196 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Clean Modern Food Brand Palette — Pure White, Warm Ivory & Dark Bold Forest Green */
+  --color-crisp-white: #FFFFFF;
+  --color-warm-ivory: #FAF7F2;
+  --color-alabaster: #FAF7F2;
+  --color-oatmeal: #FAF7F2;
+  --color-pale-stone: #F3EFE8;
+  --color-charcoal-slate: #1E293B;
+  --color-editorial-hairline: #E5E7EB;
+
+  /* Core Accents — Dark / Bold Forest Green */
+  --color-bold-green: #14532D;
+  --color-bold-green-hover: #0F3D21;
+  --color-forest-emerald: #166534;
+  --color-divine-veg-green: #15803D;
+  --color-soft-mint-surface: #ECFDF5;
+
+  /* Mapped Semantic Tokens */
+  --color-tomato-red: #14532D;
+  --color-tomato-red-cta: #14532D;
+  --color-tomato-red-hover: #0F3D21;
+  --color-golden-saffron: #166534;
+  --color-botanical-emerald: #14532D;
+  --color-rich-charcoal: #1E293B;
+  --color-tandoor-terracotta: #14532D;
+  --color-alphonso-amber: #166534;
+  --color-parchment-cream: #F3EFE8;
+  --color-fresh-leaf: #14532D;
+  --color-vanilla-cream: #FFFFFF;
+  --color-peach-cream: #FAF7F2;
+  --color-success: #15803D;
+  --color-warning: #166534;
+  --color-error: #991B1B;
+
+  --color-light-primary: #14532D;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #DCFCE7;
+  --color-light-on-primary-container: #0F3D21;
+  --color-light-secondary: #0F3D21;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #DCFCE7;
+  --color-light-on-secondary-container: #0F3D21;
+  --color-light-tertiary: #166534;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #ECFDF5;
+  --color-light-on-tertiary-container: #14532D;
+  --color-light-surface: #FFFFFF;
+  --color-light-on-surface: #1E293B;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FAF7F2;
+  --color-light-surface-container: #F3EFE8;
+  --color-light-surface-container-high: #E5E7EB;
+  --color-light-on-surface-variant: #475569;
+  --color-light-outline: #94A3B8;
+  --color-light-outline-variant: #E5E7EB;
+
+  --font-display: "EB Garamond", Georgia, serif;
+  --font-headline: "EB Garamond", Georgia, serif;
+  --font-title: "Lato", system-ui, sans-serif;
+  --font-body: "Lato", system-ui, sans-serif;
+  --font-label: "Lato", system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+
+  --text-display-lg: 3.35rem;
+  --text-display-lg--line-height: 3.75rem;
+  --text-display-lg--letter-spacing: -0.6px;
+  --text-display-lg--font-weight: 600;
+
+  --text-display-lg-mobile: 2.1rem;
+  --text-display-lg-mobile--line-height: 2.5rem;
+  --text-display-lg-mobile--letter-spacing: -0.35px;
+  --text-display-lg-mobile--font-weight: 600;
+
+  --text-display-md: 2.5rem;
+  --text-display-md--line-height: 2.85rem;
+  --text-display-md--letter-spacing: -0.4px;
+  --text-display-md--font-weight: 600;
+
+  --text-headline-lg: 2rem;
+  --text-headline-lg--line-height: 2.375rem;
+  --text-headline-lg--letter-spacing: -0.2px;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-md: 1.5rem;
+  --text-headline-md--line-height: 1.9rem;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 600;
+
+  --text-headline-sm: 1.25rem;
+  --text-headline-sm--line-height: 1.65rem;
+  --text-headline-sm--font-weight: 600;
+
+  --text-title-lg: 1.2rem;
+  --text-title-lg--line-height: 1.65rem;
+  --text-title-lg--font-weight: 700;
+
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.5rem;
+  --text-title-md--letter-spacing: 0.1px;
+  --text-title-md--font-weight: 700;
+
+  --text-title-sm: 0.875rem;
+  --text-title-sm--line-height: 1.25rem;
+  --text-title-sm--letter-spacing: 0.1px;
+  --text-title-sm--font-weight: 700;
+
+  --text-body-lg: 1.0625rem;
+  --text-body-lg--line-height: 1.65rem;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 0.95rem;
+  --text-body-md--line-height: 1.5rem;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 0.85rem;
+  --text-body-sm--line-height: 1.35rem;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-lg--letter-spacing: 0.2px;
+  --text-label-lg--font-weight: 700;
+
+  --text-label-md: 0.8125rem;
+  --text-label-md--line-height: 1.125rem;
+  --text-label-md--letter-spacing: 0.2px;
+  --text-label-md--font-weight: 700;
+
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 1rem;
+  --text-label-sm--letter-spacing: 0.25px;
+  --text-label-sm--font-weight: 700;
+
+  --text-mono-md: 0.875rem;
+  --text-mono-md--line-height: 1.25rem;
+  --text-mono-md--font-weight: 500;
+
+  --text-mono-sm: 0.75rem;
+  --text-mono-sm--line-height: 1rem;
+  --text-mono-sm--letter-spacing: 0.2px;
+  --text-mono-sm--font-weight: 500;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Dark Mode: Deep Charcoal #111827 with Bold Forest Green & Crisp Emerald accents */
+html.dark {
+  color-scheme: dark;
+  --color-crisp-white: #111827;
+  --color-warm-ivory: #18212F;
+  --color-alabaster: #111827;
+  --color-oatmeal: #18212F;
+  --color-pale-stone: #1F2937;
+  --color-vanilla-cream: #111827;
+  --color-peach-cream: #18212F;
+  --color-parchment-cream: #1F2937;
+  --color-light-surface: #111827;
+  --color-light-surface-container-lowest: #1F2937;
+  --color-light-surface-container-low: #18212F;
+  --color-light-surface-container: #1F2937;
+  --color-light-surface-container-high: #374151;
+  --color-light-on-surface: #F9FAFB;
+  --color-light-on-surface-variant: #CBD5E1;
+  --color-light-outline: #9CA3AF;
+  --color-light-outline-variant: #374151;
+  --color-light-primary-container: #103220;
+  --color-light-on-primary-container: #A7F3D0;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

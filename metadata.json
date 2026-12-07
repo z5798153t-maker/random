@@ -1,0 +1,8 @@
+{
+  "name": "Divine Agro Foods",
+  "description": "Delicious, farm-fresh canned foods under DIVINE, DOLCE, and Foodkart brands for homes, cafes, and restaurants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
